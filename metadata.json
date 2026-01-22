@@ -1,0 +1,8 @@
+{
+  "name": "VERSÃO FINAL SITE GRUPO ACANDIDO",
+  "description": "An enterprise-grade, high-performance corporate platform for Grupo A. Cândido, featuring motion-driven storytelling, disruptive design, and next-generation UI/UX.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
